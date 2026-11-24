@@ -1135,3 +1135,8 @@ html:lang(zh-CN) .kicker { font-size: 14px; letter-spacing: .04em; }
   transition: opacity .2s, transform .2s; }
 .toast.is-on { opacity: 1; transform: translate(-50%, 0); }
 @media (prefers-reduced-motion: reduce) { .toast { transition: none; } }
+
+/* 正式站：没有社群链接时页脚少一列 */
+.foot__grid--3 { grid-template-columns: 1.4fr repeat(3, 1fr); }
+@media (max-width: 1080px) { .foot__grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .foot__grid--3 { grid-template-columns: 1fr 1fr; } }
