@@ -71,7 +71,7 @@
       <span class="kicker">Security</span>
       <h1 class="h1 h1--page">Keys stay with<br>their owner.</h1>
       <p class="lead">Seed phrases and private keys are created on the device and never reach Walletalk. For a Keyless Wallet, the one share Walletalk keeps can never sign on its own.</p>
-      <a class="audit" href="#audit"><span class="audit__mark audit__mark--seal"><span class="seal seal--plain"><svg aria-hidden="true" focusable="false" class="ico"><use href="../assets/icons.svg#wt-security"/></svg></span></span><span class="audit__txt"><span class="audit__l"><b>CertiK</b> security audit</span><span class="audit__s">Planned before public launch</span></span><svg aria-hidden="true" focusable="false" class="ico ico--sm"><use href="../assets/plat.svg#p-arrow"/></svg></a>
+      <a class="audit" href="#audit"><span class="audit__mark audit__mark--seal"><span class="seal seal--plain"><svg aria-hidden="true" focusable="false" class="ico"><use href="../assets/icons.svg#wt-security"/></svg></span></span><span class="audit__txt"><span class="audit__l"><b>CertiK</b> security audit</span><span class="audit__s">In progress</span></span><svg aria-hidden="true" focusable="false" class="ico ico--sm"><use href="../assets/plat.svg#p-arrow"/></svg></a>
     </div>
     <div class="phero__vis" aria-hidden="true">
       <div class="wt-wallet wobj wobj--hero">
@@ -110,7 +110,7 @@
           <div class="slot slot--plat"><span class="slot__ic"><img src="../assets/icon.svg" alt=""></span><div class="slot__b"><div class="slot__t">Platform share</div><div class="slot__s">Walletalk keeps one share. It can never sign alone.</div></div><span class="slot__st slot__st--zero">Can’t sign alone</span></div>
         </div>
       </div>
-      <p class="keymap__foot">Any two shares sign. Device-to-device sync is end-to-end encrypted. Even if Walletalk stops running, the recovery file and backup password still export the full private key.</p>
+      <p class="keymap__foot">Any two shares sign. Device-to-device sync is end-to-end encrypted.</p>
     </div>
 
   </div>
@@ -125,7 +125,6 @@
       <div class="cmp__row" role="row"><span role="rowheader">Backup</span><span role="cell" data-w="Identity Wallet">The seed phrase, written down by the owner</span><span role="cell" data-w="Keyless Wallet">A backup password encrypts the recovery file, which is emailed automatically</span></div>
       <div class="cmp__row" role="row"><span role="rowheader">New device</span><span role="cell" data-w="Identity Wallet">Import the seed phrase</span><span role="cell" data-w="Keyless Wallet">Sync from a device in use (end-to-end encrypted), or restore with the recovery file and backup password</span></div>
       <div class="cmp__row" role="row"><span role="rowheader">Export</span><span role="cell" data-w="Identity Wallet">Seed phrase or private key, after the wallet password</span><span role="cell" data-w="Keyless Wallet">Full private key, after the wallet password, recovery file, backup password and an email code</span></div>
-      <div class="cmp__row cmp__row--hl" role="row"><span role="rowheader">If Walletalk stops running</span><span role="cell" data-w="Identity Wallet">Nothing changes. The seed phrase works in other standard (BIP39) wallets.</span><span role="cell" data-w="Keyless Wallet">The recovery file and backup password still export the full private key.</span></div>
     </div>
   </div>
 </section>
@@ -136,7 +135,7 @@
     <div class="guards guards--flush">
       <div class="guard panel"><span class="feat__ic"><svg aria-hidden="true" focusable="false" class="ico"><use href="../assets/icons.svg#wt-security"/></svg></span><h3>Password and biometrics</h3><p>Everyday signing asks for the wallet password (12+ characters) or biometrics.</p></div>
       <div class="guard panel"><span class="feat__ic"><svg aria-hidden="true" focusable="false" class="ico"><use href="../assets/icons.svg#wt-bell"/></svg></span><h3>“Not me” alerts</h3><p>Sensitive wallet actions send an email with a one-tap link that freezes signing.</p></div>
-      <div class="guard panel"><span class="feat__ic"><svg aria-hidden="true" focusable="false" class="ico"><use href="../assets/icons.svg#wt-clock"/></svg></span><h3>48-hour security hold</h3><p>Restoring on a new device starts a hold: funds can arrive, nothing can leave, and the old device is notified.</p></div>
+      <div class="guard panel"><span class="feat__ic"><svg aria-hidden="true" focusable="false" class="ico"><use href="../assets/icons.svg#wt-clock"/></svg></span><h3>Security hold</h3><p>Restoring on a new device starts a security hold: funds can still arrive, outgoing transfers are capped by limits, and the old device is notified.</p></div>
       <div class="guard panel"><span class="feat__ic"><svg aria-hidden="true" focusable="false" class="ico"><use href="../assets/icons.svg#wt-alert"/></svg></span><h3>Scam signals in chat</h3><p>Risk checks on brand-new accounts and bursts of friend requests help stop scams early.</p></div>
     </div>
   </div>
@@ -166,7 +165,7 @@
   <div class="wrap">
     <div class="sec__head"><span class="kicker">Audit &amp; disclosure</span><h2 class="h2">Open to outside checks.</h2></div>
     <div class="two">
-      <div class="panel box box--col auditcard" id="audit"><div class="auditcard__plate"><span class="seal seal--plain"><svg aria-hidden="true" focusable="false" class="ico"><use href="../assets/icons.svg#wt-security"/></svg></span><span class="auditcard__cap">Independent audit</span></div><h3 class="box__t box__t--sm">Security audit by CertiK</h3><p class="box__d">The wallet will be audited by CertiK before public launch. The full report will be published on this page.</p><p class="box__foot"><i class="wt-dot is-off"></i>Planned before public launch</p></div>
+      <div class="panel box box--col auditcard" id="audit"><div class="auditcard__plate"><span class="seal seal--plain"><svg aria-hidden="true" focusable="false" class="ico"><use href="../assets/icons.svg#wt-security"/></svg></span><span class="auditcard__cap">Independent audit</span></div><h3 class="box__t box__t--sm">Security audit by CertiK</h3><p class="box__d">A CertiK security audit of the wallet is in progress. The full report will be published on this page once complete.</p><p class="box__foot"><i class="wt-dot is-off"></i>In progress</p></div>
       <div class="panel box box--col auditcard"><div class="auditcard__plate"><span class="seal seal--plain"><svg aria-hidden="true" focusable="false" class="ico"><use href="../assets/icons.svg#wt-alert"/></svg></span><span class="auditcard__cap">Private disclosure</span></div><h3 class="box__t box__t--sm">Report a vulnerability</h3><p class="box__d">Found a security issue? Report it privately with steps to reproduce, and allow time for a fix before any public disclosure.</p><p class="box__foot"><svg aria-hidden="true" focusable="false" class="ico"><use href="../assets/icons.svg#wt-nav-cs"/></svg>Report through Customer Service in the app.</p></div>
     </div>
   </div>
